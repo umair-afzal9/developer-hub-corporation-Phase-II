@@ -1,0 +1,13 @@
+Customer Churn Model Training Run Summary
+=========================================
+Selected Best Model: logistic_regression
+
+Test Set Performance Metrics:
+- Accuracy: 0.8048
+- Precision: 0.6552
+- Recall: 0.5588
+- F1: 0.6032
+- Roc_auc: 0.8412
+
+Best Model Hyperparameters:
+{'C': 10.0, 'class_weight': None, 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': None, 'max_iter': 1000, 'multi_class': 'deprecated', 'n_jobs': None, 'penalty': 'l2', 'random_state': 42, 'solver': 'lbfgs', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}

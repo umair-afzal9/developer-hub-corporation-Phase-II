@@ -1,0 +1,101 @@
+Ticket ID,Text,True Tag
+ST-044,Please help. The search bar returns zero results even when I search for exact matches that definitely exist. Hope to hear back soon.,Bug Report
+ST-019,"Hi, Do you offer any discounts for non-profit organizations or students? Thank you for your support.",Billing
+ST-093,Please help. I am trying to log in but I am not receiving the MFA verification code on my registered mobile number.,Account Access
+ST-045,Quick question: There is a UI overlapping issue on the settings page when viewed on mobile screens. The text runs off the screen. Hope to hear back soon.,Bug Report
+ST-062,Please help. Can we get an option to export our analytics dashboard data directly to a CSV file? Thanks!,Feature Request
+ST-078,"Hi, We would love to see a chat widget that we can embed directly on our website for customer support. Please reply ASAP.",Feature Request
+ST-041,Quick question: The checkout button on the billing page is completely unresponsive. I click it and nothing happens. Hope to hear back soon.,Bug Report
+ST-076,URGENT: It would be very helpful if we could schedule automated weekly PDF reports sent to our email inbox. Hope to hear back soon.,Feature Request
+ST-021,The API response is extremely slow today. It is taking over 5 seconds to respond to simple requests. Thank you for your support.,Technical Support
+ST-087,Please help. Can you help me reset my 2FA? I lost my phone and don't have the backup recovery codes. Thanks!,Account Access
+ST-002,"Hi, I need to update my credit card details on file. Where can I find the billing portal? Thank you for your support.",Billing
+ST-026,"Hi, How do I set up custom domain SSL certificates for our hosted pages? Thanks!",Technical Support
+ST-080,I am having an issue: Is it possible to add custom fields to the user profile table? We want to track department names. Thanks!,Feature Request
+ST-020,"Hello support team, My subscription renewed automatically, but I wanted to cancel it. Can I get a refund? Please reply ASAP.",Billing
+ST-089,I received a notification that my account was logged into from another country. I want to secure it. Thank you for your support.,Account Access
+ST-011,"Hello support team, I was charged twice for my subscription this month. Can you please issue a refund for the duplicate charge? Regard, Customer.",Billing
+ST-073,Quick question: Please add support for dark mode. My eyes hurt when working late at night. Hope to hear back soon.,Feature Request
+ST-074,I am having an issue: We need a bulk user import feature via CSV to onboard our large team easily. Thank you for your support.,Feature Request
+ST-010,"Quick question: My subscription renewed automatically, but I wanted to cancel it. Can I get a refund? Regard, Customer.",Billing
+ST-051,I am having an issue: The checkout button on the billing page is completely unresponsive. I click it and nothing happens. Please reply ASAP.,Bug Report
+ST-047,I am having an issue: The notifications toggle button resets to 'off' every time I refresh the settings page. Hope to hear back soon.,Bug Report
+ST-009,URGENT: Do you offer any discounts for non-profit organizations or students? Please reply ASAP.,Billing
+ST-024,Quick question: Our team is experiencing high latency when uploading files via the API. Is there a size limit? Hope to hear back soon.,Technical Support
+ST-084,URGENT: I need to change the primary email address associated with my admin account. Thank you for your support.,Account Access
+ST-046,"Hello support team, When I try to export my report to PDF, it generates a blank document with only the header. Thanks!",Bug Report
+ST-094,Please help. I need to change the primary email address associated with my admin account. Hope to hear back soon.,Account Access
+ST-040,I am having an issue: We need to migrate our database from US-East to EU-West. What is the recommended downtime procedure? Hope to hear back soon.,Technical Support
+ST-025,The webhook signature verification keeps failing. Are the keys rotated?,Technical Support
+ST-061,I am having an issue: It would be amazing if you could add a Slack integration so we can receive notifications directly in our channel. Thanks!,Feature Request
+ST-035,"Hello support team, The webhook signature verification keeps failing. Are the keys rotated?",Technical Support
+ST-042,"Hi, Every time I try to upload a JPEG image for my profile picture, the app crashes with a 500 server error. Thank you for your support.",Bug Report
+ST-022,"I am having an issue: How do I configure the webhook integration with our external CRM? Is there documentation? Regard, Customer.",Technical Support
+ST-018,"Please help. I am being billed for a service I never signed up for. Please investigate and refund immediately. Regard, Customer.",Billing
+ST-085,Please help. Our former employee has left the company. How can we disable their account and transfer ownership?,Account Access
+ST-075,Are you planning to support multi-factor authentication (MFA) using physical security keys like YubiKey? Hope to hear back soon.,Feature Request
+ST-003,URGENT: Why did the price of my plan increase without any notification? Please clarify.,Billing
+ST-043,Please help. The dashboard charts are displaying incorrect dates. They seem to be in UTC instead of my local time zone. Thanks!,Bug Report
+ST-033,"Quick question: I'm trying to connect my database, but I get a timeout error. Our firewall is open. Hope to hear back soon.",Technical Support
+ST-049,"Quick question: When I invite a new user, they receive the invite, but clicking the accept link says 'Invitation Expired' immediately. Please reply ASAP.",Bug Report
+ST-005,"Hello support team, I would like to cancel my premium subscription. How do I downgrade to the free tier? Thanks!",Billing
+ST-050,The dark mode theme has poor contrast. Text is gray on a black background and unreadable. Thanks!,Bug Report
+ST-077,I am having an issue: Please add a tag filtering option to the ticket dashboard so we can categorize issues.,Feature Request
+ST-034,URGENT: Our team is experiencing high latency when uploading files via the API. Is there a size limit? Hope to hear back soon.,Technical Support
+ST-098,URGENT: My login session expires too quickly. Is there a way to stay logged in for 30 days? Thanks!,Account Access
+ST-072,"Hi, Can we get an option to export our analytics dashboard data directly to a CSV file? Hope to hear back soon.",Feature Request
+ST-090,"URGENT: I'm trying to register a new account, but it says my email is already in use, although I've never signed up. Please reply ASAP.",Account Access
+ST-063,Quick question: Please add support for dark mode. My eyes hurt when working late at night.,Feature Request
+ST-057,"Hello support team, The notifications toggle button resets to 'off' every time I refresh the settings page.",Bug Report
+ST-039,Quick question: The developer console is showing CORS errors when we try to fetch data from our client-side app. Thank you for your support.,Technical Support
+ST-052,"Every time I try to upload a JPEG image for my profile picture, the app crashes with a 500 server error. Hope to hear back soon.",Bug Report
+ST-067,Quick question: Please add a tag filtering option to the ticket dashboard so we can categorize issues. Thank you for your support.,Feature Request
+ST-095,"Hi, Our former employee has left the company. How can we disable their account and transfer ownership?",Account Access
+ST-030,We need to migrate our database from US-East to EU-West. What is the recommended downtime procedure?,Technical Support
+ST-016,"Quick question: My account says my payment failed, but the money was deducted from my bank account. Help! Please reply ASAP.",Billing
+ST-038,"Hello support team, Where can I find the IP addresses of your servers to whitelist them in our security group? Thank you for your support.",Technical Support
+ST-048,The password reset link in the email is broken and shows a '404 Page Not Found' error. Thank you for your support.,Bug Report
+ST-100,"Hello support team, I'm trying to register a new account, but it says my email is already in use, although I've never signed up.",Account Access
+ST-064,"Hi, We need a bulk user import feature via CSV to onboard our large team easily. Regard, Customer.",Feature Request
+ST-079,Could you add keyboard shortcuts for quick navigation between different tabs in the app? Thank you for your support.,Feature Request
+ST-037,"I'm trying to export our logs, but the export utility hangs at 50% for hours.",Technical Support
+ST-088,URGENT: My login session expires too quickly. Is there a way to stay logged in for 30 days? Hope to hear back soon.,Account Access
+ST-007,"Hi, Is there an annual subscription plan? I want to switch to save some money. Thanks!",Billing
+ST-004,"Hi, Could you send me the invoice for my payment on May 15th? I haven't received it in my email. Thank you for your support.",Billing
+ST-023,"Quick question: I'm trying to connect my database, but I get a timeout error. Our firewall is open. Thanks!",Technical Support
+ST-071,"Hi, It would be amazing if you could add a Slack integration so we can receive notifications directly in our channel. Thanks!",Feature Request
+ST-032,How do I configure the webhook integration with our external CRM? Is there documentation? Hope to hear back soon.,Technical Support
+ST-059,"I am having an issue: When I invite a new user, they receive the invite, but clicking the accept link says 'Invitation Expired' immediately. Regard, Customer.",Bug Report
+ST-060,The dark mode theme has poor contrast. Text is gray on a black background and unreadable. Thank you for your support.,Bug Report
+ST-099,I am having an issue: I received a notification that my account was logged into from another country. I want to secure it. Thank you for your support.,Account Access
+ST-097,Quick question: Can you help me reset my 2FA? I lost my phone and don't have the backup recovery codes. Please reply ASAP.,Account Access
+ST-055,"Hello support team, There is a UI overlapping issue on the settings page when viewed on mobile screens. The text runs off the screen. Please reply ASAP.",Bug Report
+ST-006,"Hi, My account says my payment failed, but the money was deducted from my bank account. Help! Thanks!",Billing
+ST-086,"Hello support team, I keep getting an 'Unauthorized Access' error when I try to log into the developer dashboard. Regard, Customer.",Account Access
+ST-056,"URGENT: When I try to export my report to PDF, it generates a blank document with only the header. Hope to hear back soon.",Bug Report
+ST-070,Is it possible to add custom fields to the user profile table? We want to track department names. Hope to hear back soon.,Feature Request
+ST-082,Please help. My account has been locked due to too many failed login attempts. Can you please unlock it? Hope to hear back soon.,Account Access
+ST-054,I am having an issue: The search bar returns zero results even when I search for exact matches that definitely exist.,Bug Report
+ST-027,"I'm trying to export our logs, but the export utility hangs at 50% for hours. Regard, Customer.",Technical Support
+ST-065,"Hello support team, Are you planning to support multi-factor authentication (MFA) using physical security keys like YubiKey?",Feature Request
+ST-096,URGENT: I keep getting an 'Unauthorized Access' error when I try to log into the developer dashboard. Thank you for your support.,Account Access
+ST-053,Quick question: The dashboard charts are displaying incorrect dates. They seem to be in UTC instead of my local time zone.,Bug Report
+ST-058,"Hello support team, The password reset link in the email is broken and shows a '404 Page Not Found' error. Thanks!",Bug Report
+ST-008,"Hello support team, I am being billed for a service I never signed up for. Please investigate and refund immediately. Thanks!",Billing
+ST-029,Please help. The developer console is showing CORS errors when we try to fetch data from our client-side app. Please reply ASAP.,Technical Support
+ST-066,Please help. It would be very helpful if we could schedule automated weekly PDF reports sent to our email inbox.,Feature Request
+ST-081,"URGENT: I forgot my password and the password reset email is not arriving in my inbox. Yes, I checked spam. Please reply ASAP.",Account Access
+ST-092,"Hello support team, My account has been locked due to too many failed login attempts. Can you please unlock it? Thanks!",Account Access
+ST-083,I am trying to log in but I am not receiving the MFA verification code on my registered mobile number. Please reply ASAP.,Account Access
+ST-012,I am having an issue: I need to update my credit card details on file. Where can I find the billing portal? Please reply ASAP.,Billing
+ST-017,"URGENT: Is there an annual subscription plan? I want to switch to save some money. Regard, Customer.",Billing
+ST-068,Quick question: We would love to see a chat widget that we can embed directly on our website for customer support. Hope to hear back soon.,Feature Request
+ST-069,URGENT: Could you add keyboard shortcuts for quick navigation between different tabs in the app?,Feature Request
+ST-028,Where can I find the IP addresses of your servers to whitelist them in our security group?,Technical Support
+ST-015,Please help. I would like to cancel my premium subscription. How do I downgrade to the free tier? Hope to hear back soon.,Billing
+ST-031,Quick question: The API response is extremely slow today. It is taking over 5 seconds to respond to simple requests.,Technical Support
+ST-091,"Hello support team, I forgot my password and the password reset email is not arriving in my inbox. Yes, I checked spam. Regard, Customer.",Account Access
+ST-014,"Hello support team, Could you send me the invoice for my payment on May 15th? I haven't received it in my email. Thanks!",Billing
+ST-001,"Hi, I was charged twice for my subscription this month. Can you please issue a refund for the duplicate charge?",Billing
+ST-013,"Hi, Why did the price of my plan increase without any notification? Please clarify. Thank you for your support.",Billing
+ST-036,Quick question: How do I set up custom domain SSL certificates for our hosted pages?,Technical Support
